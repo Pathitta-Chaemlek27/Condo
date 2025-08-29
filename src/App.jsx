@@ -1,31 +1,29 @@
-import React, { useRef } from 'react';
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
-import Header from './components/Header';
-import Home from './pages/Home';
-import Findstore from './pages/Findstore';
-import SearchRestaurants from './pages/SearchRestaurants';
-import Footer from './components/Footer';
-import RestaurantDetail from './pages/RestaurantDetail';
-import CardDetail from './pages/CardDetail';
+import React, { useRef } from "react";
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import Header from "./components/Header";
+import Home from "./pages/Home";
+import Findstore from "./pages/Findstore";
+import SearchRestaurants from "./pages/SearchRestaurants";
+import Footer from "./components/Footer";
+import RestaurantDetail from "./pages/RestaurantDetail";
+import CardDetail from "./pages/CardDetail";
+import ContactPage from "./pages/ContactPage"; // นำเข้าคอมโพเนนต์ ContactPage
 
 const App = () => {
   const homeRef = useRef(null);
   const findStoreRef = useRef(null);
 
   const scrollToHome = () => {
-    homeRef.current?.scrollIntoView({ behavior: 'smooth' });
+    homeRef.current?.scrollIntoView({ behavior: "smooth" });
   };
 
   const scrollToFindStore = () => {
-    findStoreRef.current?.scrollIntoView({ behavior: 'smooth' });
+    findStoreRef.current?.scrollIntoView({ behavior: "smooth" });
   };
 
   return (
     <Router>
-      <Header
-        onHomeClick={scrollToHome}
-        onFindStoreClick={scrollToFindStore}
-      />
+      <Header onHomeClick={scrollToHome} onFindStoreClick={scrollToFindStore} />
 
       <Routes>
         {/* หน้าแรก */}
@@ -42,15 +40,18 @@ const App = () => {
               </div>
 
               <SearchRestaurants />
-              <Footer />
             </>
           }
         />
-
+        
         {/* หน้ารายละเอียดร้าน */}
+        <Route path="/" element={<Home />} />
+        <Route path="/Findstore" element={<Findstore />} />
+        <Route path="/contact" element={<ContactPage />} /> {/* เพิ่มตรงนี้ */}
         <Route path="/restaurant/:id" element={<CardDetail />} />
         <Route path="/restaurant/:id" element={<RestaurantDetail />} />
       </Routes>
+      <Footer />
     </Router>
   );
 };

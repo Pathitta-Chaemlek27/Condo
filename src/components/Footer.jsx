@@ -58,7 +58,7 @@ const Footer = () => {
 
       {/* เส้นแบ่ง + ลิขสิทธิ์ */}
       <div className="border-t border-white mt-10 pt-4 text-center text-sm">
-        © 2024 หอพักดี. สงวนลิขสิทธิ์.
+        © 2025 หอพักดี. สงวนลิขสิทธิ์.
       </div>
     </footer>
   );

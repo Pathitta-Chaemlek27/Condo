@@ -2,7 +2,7 @@ import React from "react";
 
 const ContactPage = () => {
   return (
-    <div className="bg-gray-50 text-gray-800 px-4 md:px-16 py-10 space-y-16">
+    <div className="bg-gray-50 text-gray-800 px-4 md:px-16 py-10 space-y-16 mt-20">
       {/* Section 1: Contact Info */}
       <section className="text-center space-y-4">
         <h2 className="text-3xl font-bold">ติดต่อเรา</h2>
