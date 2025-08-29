@@ -29,25 +29,13 @@ const Header = ({ onHomeClick, onFindStoreClick }) => {
             ค้นหาหอพัก
             </Link>
           </button>
-          <a href="#about" className="hover:text-blue-600">
-            เกี่ยวกับเรา
-          </a>
+          
       <Link to="/contact" className="hover:text-blue-600">
             ติดต่อ
           </Link>
         </nav>
 
-        {/* Right-side actions */}
-        <div className="flex items-center space-x-4">
-          <div className="flex items-center space-x-1 text-gray-700">
-            <FaHeart className="text-gray-500" />
-            <span className="text-sm">รายการโปรด</span>
-          </div>
-          <button className="flex items-center bg-gradient-to-r from-cyan-500 to-green-400 text-white px-4 py-1.5 rounded-md text-sm hover:opacity-90">
-            <FaUser className="mr-2" />
-            เข้าสู่ระบบ
-          </button>
-        </div>
+
       </div>
     </header>
   );
