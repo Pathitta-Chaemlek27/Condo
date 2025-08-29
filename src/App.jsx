@@ -27,8 +27,25 @@ const App = () => {
 
       <Routes>
         {/* หน้าแรก */}
+        
         <Route
-          path="/"
+          path="/*"
+          element={
+            <>
+              <div ref={homeRef}>
+                <Home onFindStoreClick={scrollToFindStore} />
+              </div>
+
+              <div ref={findStoreRef} className="pt-24">
+                <Findstore />
+              </div>
+
+              <SearchRestaurants />
+            </>
+          }
+        />
+        <Route
+          path="/Findstore"
           element={
             <>
               <div ref={homeRef}>
@@ -45,7 +62,7 @@ const App = () => {
         />
         
         {/* หน้ารายละเอียดร้าน */}
-        <Route path="/" element={<Home />} />
+        
         <Route path="/Findstore" element={<Findstore />} />
         <Route path="/contact" element={<ContactPage />} /> {/* เพิ่มตรงนี้ */}
         <Route path="/restaurant/:id" element={<CardDetail />} />
