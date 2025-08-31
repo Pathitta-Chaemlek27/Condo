@@ -34,9 +34,8 @@ const ContactPage = () => {
             <div className="text-blue-500 text-3xl">✉️</div>
             <h3 className="font-bold">อีเมล</h3>
             <p>
-              info@campushaven.co.th<br />
-              booking@campushaven.co.th<br />
-              support@campushaven.co.th
+              Music@gmail.com<br />
+              Rittichok@gmail.com<br />
             </p>
           </div>
 

@@ -6,8 +6,8 @@ const dorms = [
     rating: 4.8,
     reviews: 124,
     gender: "ชาย-หญิง",
-    price: 3500,
-    img: "/img/h4.jpg",
+    price: 1500,
+    img: "/img/mmm(1).webp",
     features: ["Wi-Fi", "แอร์", "ร้านอาหาร"],
   },
   {
@@ -17,8 +17,8 @@ const dorms = [
     rating: 4.9,
     reviews: 89,
     gender: "หญิง",
-    price: 4200,
-    img: "/img/h5.jpg",
+    price: 3200,
+    img: "/img/nn.jpg",
     features: ["Wi-Fi", "ฟิตเนส"],
   },
   {
@@ -28,8 +28,8 @@ const dorms = [
     rating: 4.6,
     reviews: 156,
     gender: "ชาย",
-    price: 2800,
-    img: "/img/h6.jpg",
+    price: 5800,
+    img: "/img/ww.webp",
     features: ["Wi-Fi", "แอร์"],
   },
   {
@@ -39,8 +39,8 @@ const dorms = [
     rating: 4.7,
     reviews: 98,
     gender: "ชาย-หญิง",
-    price: 5500,
-    img: "/img/h7.jpg",
+    price: 8500,
+    img: "/img/Z.webp",
     features: ["Wi-Fi", "ร้านอาหาร"],
   },
 ];

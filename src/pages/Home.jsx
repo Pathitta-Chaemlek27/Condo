@@ -45,11 +45,11 @@ const Home = () => {
         {/* สถิติ */}
         <div className="flex justify-center gap-10 mt-10 text-white font-medium text-sm md:text-base">
           <div>
-            <p className="text-2xl font-bold">500+</p>
+            <p className="text-2xl font-bold">100+</p>
             <p>หอพักทั้งหมด</p>
           </div>
           <div>
-            <p className="text-2xl font-bold">50+</p>
+            <p className="text-2xl font-bold">20+</p>
             <p>มหาวิทยาลัยที่ครอบคลุม</p>
           </div>
           <div>
